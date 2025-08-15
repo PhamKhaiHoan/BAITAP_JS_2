@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Bài Tập 1: Quản lí tuyển sinh -->
+    <div class="baiTap">
+      <h1>Bài Tập 1: Quản lí tuyển sinh</h1>
+
+      <input type="text" id="diemChuan" placeholder="Điểm chuẩn" />
+      <input type="text" id="diem1" placeholder="Điểm môn 1" />
+      <input type="text" id="diem2" placeholder="Điểm môn 2" />
+      <input type="text" id="diem3" placeholder="Điểm môn 3" />
+      <input type="text" id="khuVuc" placeholder="Khu vực" />
+      <input type="text" id="doiTuong" placeholder="Đối tượng" />
+
+      <button onclick="tinhDiem()">Kiểm tra</button>
+
+      <h3 id="result"></h3>
+    </div>
+
+    <!-- Bài Tập 2: Tính tiền điện -->
+    <div class="baiTap">
+      <h1>Bài Tập 2: Tính tiền điện</h1>
+      <input type="text" id="ten" placeholder="Tên" />
+      <input type="text" id="soKw" placeholder="Số KW tiêu thụ" />
+      <button onclick="tinhTienDien()">Tính tiền</button>
+      <h3 id="result2"></h3>
+    </div>
+
+    <!-- Bài Tập 3: Tính thuế thu nhập cá nhân -->
+    <div class="baiTap">
+      <h1>Bài Tập 3: Tính thuế thu nhập cá nhân</h1>
+      <input type="text" id="hoTen" placeholder="Họ tên" />
+      <input type="text" id="thuNhap" placeholder="Tổng thu nhập năm" />
+      <input
+        type="text"
+        id="soNguoiPhuThuoc"
+        placeholder="Số người phụ thuộc"
+      />
+      <button onclick="tinhThue()">Tính thuế</button>
+      <h3 id="result3"></h3>
+    </div>
+
+    <!-- Bài Tập 4: Tính tiền cáp -->
+    <div class="baiTap">
+      <h1>Bài Tập 4: Tính tiền cáp</h1>
+      <input type="text" id="maKH" placeholder="Mã khách hàng" />
+
+      <select name="loaiKH" id="loaiKH" onchange="ktLoaiKH()">
+        <option value="">-- Chọn loại khách hàng --</option>
+        <option value="Nhà dân">Nhà dân</option>
+        <option value="Doanh nghiệp">Doanh nghiệp</option>
+      </select>
+
+      <input type="text" id="soKetNoi" placeholder="Số kết nối" style="display: inline-block;"/>
+      <input type="text" id="soKenhCaoCap" placeholder="Số kênh cao cấp" />
+      <button onclick="tinhTienCap()">Tính tiền</button>
+      <h3 id="result4"></h3>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
